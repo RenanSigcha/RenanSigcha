@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Sistemas+web+completos+con+Laravel;APIs%2C+PWAs+y+bases+de+datos+PostgreSQL;Ingeniero+en+Software+-+UEB" alt="Texto dinámico" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Sistemas+web+completos+con+Laravel;APIs%2C+PWAs+y+bases+de+datos+PostgreSQL;Ingeniero+en+Software" alt="Texto dinámico" />
 </p>
 
 <p align="center">
