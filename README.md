@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./gemini-svg.svg" alt="Banner Renan Sigcha" width="100%" />
+  <img src="./logo.svg" alt="Banner Renan Sigcha" width="100%" />
 </p>
 
 <p align="center">
