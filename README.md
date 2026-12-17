@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1B3A57&height=200&section=header&text=Renan%20Sigcha&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Laravel%20%2B%20PostgreSQL&descSize=20&descAlignY=62&animation=fadeIn" alt="Banner Renan Sigcha" width="100%" />
+  <img src="./gemini-svg.svg" alt="Banner Renan Sigcha" width="100%" />
 </p>
 
 <p align="center">
