@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Banner Renan Sigcha" width="100%" />
+</p>
 # ¡Hola! Soy Renan 👋
 
 Soy un apasionado por la tecnología impulsado por una constante curiosidad por comprender el funcionamiento de los sistemas y descubrir formas de mejorarlos. Disfruto tener una visión integral y versátil: exploro desde la arquitectura de software y el desarrollo de aplicaciones web, hasta el mantenimiento de hardware y la edición audiovisual.
