@@ -1,9 +1,22 @@
 <p align="center">
-  <img src="./banner.png" alt="Banner Renan Sigcha" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1B3A57&height=200&section=header&text=Renan%20Sigcha&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Laravel%20%2B%20PostgreSQL&descSize=20&descAlignY=62&animation=fadeIn" alt="Banner Renan Sigcha" width="100%" />
 </p>
-# ¡Hola! Soy Renan 👋
 
-Soy un apasionado por la tecnología impulsado por una constante curiosidad por comprender el funcionamiento de los sistemas y descubrir formas de mejorarlos. Disfruto tener una visión integral y versátil: exploro desde la arquitectura de software y el desarrollo de aplicaciones web, hasta el mantenimiento de hardware y la edición audiovisual.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Sistemas+web+completos+con+Laravel;APIs%2C+PWAs+y+bases+de+datos+PostgreSQL;Ingeniero+en+Software+-+UEB" alt="Texto dinámico" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/renan-sigcha-971089318/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="renansigcha12@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/RenanSigcha" target="_blank"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Guaranda%2C%20Bol%C3%ADvar-Ecuador-1F6FEB?style=flat-square&labelColor=555555" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/Estado-Pr%C3%B3ximo%20Ingeniero%20en%20Software-1F6FEB?style=flat-square&labelColor=555555" alt="Estado" />
+</p>
+</p> Soy un apasionado por la tecnología impulsado por una constante curiosidad por comprender el funcionamiento de los sistemas y descubrir formas de mejorarlos. Disfruto tener una visión integral y versátil: exploro desde la arquitectura de software y el desarrollo de aplicaciones web, hasta el mantenimiento de hardware y la edición audiovisual.
 
 Creo firmemente en el aprendizaje continuo y en la construcción de soluciones tecnológicas eficientes que resuelvan problemas del mundo real.
 
